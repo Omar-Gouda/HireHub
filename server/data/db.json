@@ -1,0 +1,681 @@
+{
+  "users": [
+    {
+      "id": "USR-A28D005D",
+      "fullName": "New User",
+      "preferredName": "Client (Edit Jobs)",
+      "email": "new.user@hirehub.com",
+      "password": "Welcome@1234",
+      "role": "client",
+      "title": "Team Lead",
+      "seniority": "Lead",
+      "organization": "HireHub",
+      "phone": "+1 255 125 5564",
+      "location": {
+        "country": "Egypt",
+        "state": "Giza",
+        "city": "Giza"
+      },
+      "organizationLocation": "",
+      "linkedin": "",
+      "socialLinks": "",
+      "createdByAdmin": true,
+      "firstLoginCompleted": true,
+      "hasCompletedTutorial": true,
+      "createdAt": "2026-02-21T22:31:26.302Z"
+    },
+    {
+      "id": "USR-654D5359",
+      "fullName": "Test User",
+      "preferredName": "Test",
+      "email": "testuser@hirehub.com",
+      "password": "MrH@130199",
+      "role": "resource_manager",
+      "title": "Resource Manager",
+      "seniority": "Mid-Level",
+      "organization": "HireHub",
+      "phone": "01017009414",
+      "location": {
+        "country": "Egypt",
+        "state": "Cairo",
+        "city": "Haram"
+      },
+      "organizationLocation": "",
+      "linkedin": "",
+      "socialLinks": "",
+      "createdByAdmin": false,
+      "firstLoginCompleted": true,
+      "hasCompletedTutorial": true,
+      "createdAt": "2026-02-21T22:23:22.103Z",
+      "profilePhoto": ""
+    },
+    {
+      "id": "USR-01802456",
+      "fullName": "Omar M. Gouda",
+      "preferredName": "Omar",
+      "email": "omar.gouda@hirehub.com",
+      "password": "MrH@130199",
+      "role": "admin",
+      "title": "Lead Software Engineer",
+      "seniority": "Director",
+      "organization": "HireHub",
+      "phone": "01017009415",
+      "location": {
+        "country": "Egypt",
+        "state": "Giza",
+        "city": "Haram"
+      },
+      "organizationLocation": "",
+      "linkedin": "omar-jud",
+      "socialLinks": "",
+      "createdByAdmin": false,
+      "firstLoginCompleted": true,
+      "hasCompletedTutorial": true,
+      "createdAt": "2026-02-21T18:53:57.942Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "JOB-6300",
+      "title": "React Developer",
+      "company": "GitHub",
+      "ownerId": "USR-01802456",
+      "ownerName": "Omar M. Gouda",
+      "organization": "HireHub",
+      "employmentType": "Contract",
+      "contractDuration": "3 Month",
+      "salaryMin": "50",
+      "salaryMax": "90",
+      "location": "Toronto, ON, Canada",
+      "startDate": "2026-05-15",
+      "workModel": "Hybrid",
+      "mustHaveSkills": "HTML, CSS, Javascript, React, Tailwind",
+      "niceToHaveSkills": "Bootstrap, Nodejs",
+      "description": "A frontend developer, with a very good experience in react and can handle states and components",
+      "status": "Opened",
+      "createdAt": "2026-02-21T22:29:48.251Z",
+      "updatedAt": "2026-02-21T22:32:51.782Z",
+      "idealApplicant": "React Developer ideal applicant: Strong experience with HTML, CSS, Javascript, React, Tailwind, and bonus points for Bootstrap, Nodejs.",
+      "type": "Contract",
+      "value": "$/hr 50 - 90"
+    }
+  ],
+  "applicants": [
+    {
+      "id": "APP-2BBB7276",
+      "fullName": "Neha Verma",
+      "title": "Sales Force Developer",
+      "seniority": "Senior",
+      "email": "nehanoni@gmail.com",
+      "phone": "+1 647-512-3781",
+      "linkedin": "",
+      "github": "",
+      "location": "",
+      "resumeText": "Neha Verma\n\n📍 North York, Toronto, ON M2R 2X8\n\n📞 +1 647-512-3781 | ☎ nehanoni@gmail.com\n\nPermanent Resident – Canada\n\n\n\n\n\nProfessional Summary\n\n\n\nI am a Toronto-based professional with 14+ years of expertise in international sales, Events and Exhibitions, and customer service. Proficient in CRM systems (HubSpot, Salesforce, Zoho), photography and video editing software, and Microsoft Office applications. Open to business travel, cross-cultural collaboration, and developing new business opportunities.\n\n\n\nKey Skills\n\n\n\nInternational Sales & Business Development\n\nEvent & Trade Show Management\n\nTeam Leadership & Training\n\nCustomer Service & Client Relations\n\nLead Generation & Sales Strategy\n\nOrganizational & Time Management Skills\n\n\n\nWork Experience\n\nManager – International Events & Audience Development - Sovereign Wealth Fund Institute Inc. (USA) - March 2021 – November 2024\n\n\n\nProvided corporate support to Account and Sales Managers across various global markets.\n\nConceptualized, organized, and executed international event activities.\n\nCoordinated event plans, meeting schedules, and post-event evaluations.\n\nDelivered presentations promoting programs and business initiatives.\n\nBuilt strong client relationships and ensured customer service excellence.\n\nPromoted diversity, inclusion, and teamwork in fast-paced environments.\n\nManager – International Sales (Exhibitions USA) - Triumfo Inc. Feb 2014 – Feb 2021\n\n\n\nLed international sales for exhibitions, booth designs, and events across the US and Europe.\n\nBuilt strategic client partnerships and developed business in new markets.\n\n\n\nAviation Sales Specialist - Prabhatam Aviation Pvt. Ltd. (Helicopters/Charters/Choppers)\n\nFebruary 2010 – May 2014\n\n\n\nSold helicopter and charter services to government and tourism industries.\n\nManaged sales and marketing team activities.\n\nCustomer Service Specialist - Jaypee Greens Real Estate (Hotels & Golf Resorts)\n\nMarch 2004 – May 2010\n\n\n\nEnsured high-quality customer service in a luxury real estate environment.\n\n\n\nCountries Visited for Work\n\n\n\nJapan, Ethiopia, UAE (Dubai, Sharjah, Abu Dhabi), Muscat, Hong Kong, Taiwan, Zambia, Zimbabwe, Angola, Malawi, USA (Las Vegas, New York, Chicago, Los Angeles, Orlando, and more), and Canada. Valid U.S. Visa Holder\n\n\n\nEducation & Certifications\n\n\n\nMBA in International Business, National Institute of Management\n\nBA in Economics & Small Business, Delhi University\n\nAdvanced Diploma – Web & E-commerce Technology\n\nWeb Developer Certification, NIIT\n\nCustomer Service Training, North Star Call Centre College\n\nSmart Serve Certified (Ontario) – Valid until December 11, 2029\n\n\n\nTechnical Skills\n\n\n\nMicrosoft Office Suite (Excel – Advanced, PowerPoint – Advanced, Word)\n\nCRM Tools (HubSpot, Salesforce, Zoho)\n\nPhotography and Video Editing (Adobe Photoshop, Adobe Premiere Pro)\n\nWeb Design and E-commerce Management\n\nEvent Management Platforms and Software\n\n\n\nInterests\n\n\n\nBusiness travel and international market exploration\n\nCorporate event management and sponsorship networking\n\nPhotography and creative media editing",
+      "resumeHistory": [],
+      "workedWithUsBefore": false,
+      "offLimits": false,
+      "offLimitsReason": "",
+      "lastContactDate": "2026-02-21T22:25:01.889Z",
+      "lastContactBy": "Test User",
+      "profileCreatedDate": "2026-02-21T22:25:01.889Z",
+      "profileCreatedBy": "Test User",
+      "profileCreatedByUserId": "USR-654D5359"
+    },
+    {
+      "id": "APP-97969430",
+      "fullName": "Anum Haq",
+      "title": "Digital Marketing",
+      "seniority": "Mid",
+      "email": "anamnaqi@gmail.com",
+      "phone": "(647) 458-8862",
+      "linkedin": "",
+      "github": "",
+      "location": "",
+      "resumeText": "Anum Haq\n\nMilton, ON | (647) 458-8862 | anamnaqi@gmail.com | LinkedIn\n\nProfessional Summary\n\nData driven Marketing Professional with over 4 years of experience in Digital & Traditional Marketing driving lead generation, customer engagement and brand awareness.\n\nSkills & Tools\n\n\n\nMarketing Content Development & Optimization\n\nOmni Channel Marketing Campaigns\n\nCampaign Performance Monitoring & Reporting\n\nMarketing Calendar & Budget Planning\n\nSocial Media Management (Facebook, Instagram, X, Pinterest)\n\nEmail Blasts, Social Media & Blog Posts\n\nWebsite/Landing Page Content Management\n\nEvents, Tradeshows, Conferences & Promotional Activities\n\nConsistency of Branding & Messaging\n\nMarketing Collateral Development\n\nSignages, Brochures, Flyers & Catalogues Development\n\nMarketing Communications Development\n\nCustomer Surveys & Feedback Gathering\n\nClient services /Relationship Building / CRM\n\nProject Coordination\n\nSales Quotations & Estimates\n\nCompetitor & Market Research\n\nVendor & Agency Management\n\nCanva, MS Office Suite\n\nPresentation & Communication Skills\n\nMulti-Tasking & Time Management\n\nData Analysis & Tracking\n\n\n\nWork Experience\n\nMarketing Specialist | Wild Stone\tNov 2019 – Sep 2023\n\nA premium brand of recliner sofas, massage & gaming chairs, auditorium & cinema chairs, coffee tables, artificial plants, waterfalls & wallpapers.\n\nMarketing Content Development & Optimization: Spearheaded social media management and marketing & content development for digital & traditional channels in line with marketing calendar.\n\nMarketing Calendar & Budget Planning: Assisted with development of annual marketing calendar and budget planning to enhance brand awareness, customer acquisition and revenue generation.\n\nSocial Media & Website Management: Managed brand’s presence across Facebook, Instagram, and YouTube by developing & scheduling visually appealing posts, engaging articles and videos to enhance brand & product awareness.\n\nMarketing Collateral Development: Worked with cross-functional teams to develop marketing collateral including brochures, flyers, signages as well as client presentations and maintained an inventory of all marketing assets.\n\nEvent Management for Exhibitions & Tradeshows: Coordinated event management, logistics, vendor management, brand signages at various tradeshows to drive brand visibility.\n\nOmni Channel Marketing Campaigns: Worked with agency to develop compelling & engaging content and execute omni- channel marketing campaigns across Facebook, Instagram, and Google.\n\nCampaign Performance Monitoring, Reporting & ROI Optimization: Compiled campaign performance metrics and provided key insights and recommendations to marketing manager to enhance campaign performance.\n\nMarket & Competitor Research: Conducted market & competitor research to identify growth opportunities and worked with sales teams to capitalize on white spaces.\n\nSales Quotations & Estimates: Collaborated with sales to develop quotations & estimates for client RFQs with promotional & discounted pricing.\n\nMarketing Administrative Support: Performed general administrative tasks; emails, filing, calendar meetings, couriers, circulating documents & meeting minutes, travel arrangements, expense management, and other ad-hoc tasks as required.\n\nEducation & Publications\n\nContent Marketing and SEO Fundamentals\t Lahore University of Management Sciences Masters in Educational Leadership and Management\tBeacon House National University Bachelors of Business Administration - Marketing\t\tSuperior University\n\nConducted market research and successfully published my research paper, The impact of Perceived Quality, Value and Loyalty on the Customer Retention in the Telecommunication Sector of Pakistan. Journal: International Journal of online Marketing Research (IJOMR), Vol 2(2), 25-21",
+      "resumeHistory": [],
+      "workedWithUsBefore": false,
+      "offLimits": false,
+      "offLimitsReason": "",
+      "lastContactDate": "2026-02-21T22:25:12.492Z",
+      "lastContactBy": "Test User",
+      "profileCreatedDate": "2026-02-21T22:24:32.857Z",
+      "profileCreatedBy": "Test User",
+      "profileCreatedByUserId": "USR-654D5359"
+    }
+  ],
+  "submissions": [],
+  "activities": [
+    {
+      "id": "ACT-714D6ACA",
+      "createdAt": "2026-02-21T23:40:13.792Z",
+      "userId": "USR-01802456",
+      "type": "auth",
+      "title": "Logged into HireHub",
+      "path": "/"
+    },
+    {
+      "id": "ACT-DD9B61F8",
+      "createdAt": "2026-02-21T22:33:38.294Z",
+      "userId": "USR-01802456",
+      "type": "auth",
+      "title": "Logged into HireHub",
+      "path": "/"
+    },
+    {
+      "id": "ACT-39908D90",
+      "createdAt": "2026-02-21T22:33:27.120Z",
+      "userId": "USR-A28D005D",
+      "type": "chat",
+      "title": "Sent a direct message",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-8A595B44",
+      "createdAt": "2026-02-21T22:32:51.782Z",
+      "userId": "USR-A28D005D",
+      "type": "jobs",
+      "title": "Updated job React Developer",
+      "path": "/jobs"
+    },
+    {
+      "id": "ACT-E0B181DC",
+      "createdAt": "2026-02-21T22:32:48.399Z",
+      "userId": "USR-A28D005D",
+      "type": "jobs",
+      "title": "Updated job React Developer",
+      "path": "/jobs"
+    },
+    {
+      "id": "ACT-BAEC34D8",
+      "createdAt": "2026-02-21T22:32:25.530Z",
+      "userId": "USR-A28D005D",
+      "type": "profile",
+      "title": "Updated personal profile",
+      "path": "/profile"
+    },
+    {
+      "id": "ACT-AAFC80F0",
+      "createdAt": "2026-02-21T22:31:58.176Z",
+      "userId": "USR-A28D005D",
+      "type": "auth",
+      "title": "Logged into HireHub",
+      "path": "/"
+    },
+    {
+      "id": "ACT-E63F6E29",
+      "createdAt": "2026-02-21T22:31:26.302Z",
+      "userId": "USR-01802456",
+      "type": "users",
+      "title": "Created New User's account",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-378CCA97",
+      "createdAt": "2026-02-21T22:30:13.933Z",
+      "userId": "USR-01802456",
+      "type": "chat",
+      "title": "Sent a direct message",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-C2C7666D",
+      "createdAt": "2026-02-21T22:29:48.252Z",
+      "userId": "USR-01802456",
+      "type": "jobs",
+      "title": "Created job React Developer",
+      "path": "/jobs"
+    },
+    {
+      "id": "ACT-C93D9C81",
+      "createdAt": "2026-02-21T22:27:02.533Z",
+      "userId": "USR-01802456",
+      "type": "users",
+      "title": "Updated email for user USR-654D5359",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-5C5A7858",
+      "createdAt": "2026-02-21T22:27:02.532Z",
+      "userId": "USR-01802456",
+      "type": "profile",
+      "title": "Updated Test User's profile",
+      "path": "/profile/USR-654D5359"
+    },
+    {
+      "id": "ACT-3948A682",
+      "createdAt": "2026-02-21T22:26:51.863Z",
+      "userId": "USR-01802456",
+      "type": "chat",
+      "title": "Sent a direct message",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-BB9899DF",
+      "createdAt": "2026-02-21T22:26:40.863Z",
+      "userId": "USR-01802456",
+      "type": "auth",
+      "title": "Logged into HireHub",
+      "path": "/"
+    },
+    {
+      "id": "ACT-07493164",
+      "createdAt": "2026-02-21T22:26:32.677Z",
+      "userId": "USR-654D5359",
+      "type": "profile",
+      "title": "Updated personal profile",
+      "path": "/profile"
+    },
+    {
+      "id": "ACT-031A87B1",
+      "createdAt": "2026-02-21T22:26:28.416Z",
+      "userId": "USR-654D5359",
+      "type": "email-request",
+      "title": "Requested email update: Please update my email address, I want to Remove the \".\" in my Email",
+      "path": "/profile"
+    },
+    {
+      "id": "ACT-23F91DAD",
+      "createdAt": "2026-02-21T22:25:38.090Z",
+      "userId": "USR-654D5359",
+      "type": "chat",
+      "title": "Sent a direct message",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-701F2460",
+      "createdAt": "2026-02-21T22:25:31.179Z",
+      "userId": "USR-654D5359",
+      "type": "chat",
+      "title": "Sent a direct message",
+      "path": "/contacts"
+    },
+    {
+      "id": "ACT-BB846977",
+      "createdAt": "2026-02-21T22:25:12.492Z",
+      "userId": "USR-654D5359",
+      "type": "resources",
+      "title": "Updated applicant Anum Haq",
+      "path": "/resources/APP-97969430"
+    },
+    {
+      "id": "ACT-B42C274F",
+      "createdAt": "2026-02-21T22:25:01.889Z",
+      "userId": "USR-654D5359",
+      "type": "resources",
+      "title": "Created applicant profile for Neha Verma",
+      "path": "/resources/APP-2BBB7276"
+    },
+    {
+      "id": "ACT-4DB76BE8",
+      "createdAt": "2026-02-21T22:24:32.857Z",
+      "userId": "USR-654D5359",
+      "type": "resources",
+      "title": "Created applicant profile for Anum Haq",
+      "path": "/resources/APP-97969430"
+    },
+    {
+      "id": "ACT-FBDFEB43",
+      "createdAt": "2026-02-21T22:23:22.103Z",
+      "userId": "USR-654D5359",
+      "type": "auth",
+      "title": "Created an account",
+      "path": "/profile"
+    }
+  ],
+  "todos": {
+    "USR-654D5359": [
+      {
+        "id": "TODO-38D514E3",
+        "text": "Hello World",
+        "done": false
+      },
+      {
+        "id": "TODO-6B8F87C9",
+        "text": "This is a Mock",
+        "done": true
+      },
+      {
+        "id": "TODO-7DB4BE7A",
+        "text": "ATS Tracker",
+        "done": true
+      }
+    ]
+  },
+  "applicantNotes": [],
+  "notifications": [
+    {
+      "id": "NTF-8D5EAA4C",
+      "createdAt": "2026-02-21T22:33:27.120Z",
+      "read": true,
+      "userId": "USR-01802456",
+      "triggeredByUserId": "USR-A28D005D",
+      "type": "chat",
+      "title": "New Chat Message",
+      "message": "New User: Hello Boss",
+      "path": "/contacts"
+    },
+    {
+      "id": "NTF-18A03261",
+      "createdAt": "2026-02-21T22:30:13.933Z",
+      "read": false,
+      "userId": "USR-654D5359",
+      "triggeredByUserId": "USR-01802456",
+      "type": "chat",
+      "title": "New Chat Message",
+      "message": "Omar M. Gouda: JOB-6300",
+      "path": "/contacts"
+    },
+    {
+      "id": "NTF-776ABDFC",
+      "createdAt": "2026-02-21T22:26:51.863Z",
+      "read": false,
+      "userId": "USR-654D5359",
+      "triggeredByUserId": "USR-01802456",
+      "type": "chat",
+      "title": "New Chat Message",
+      "message": "Omar M. Gouda: Yes sure",
+      "path": "/contacts"
+    },
+    {
+      "id": "NTF-F6046337",
+      "createdAt": "2026-02-21T22:26:28.416Z",
+      "read": true,
+      "userId": "USR-01802456",
+      "triggeredByUserId": "USR-654D5359",
+      "type": "email-request",
+      "title": "User Email Update Request",
+      "message": "Test User requested an email update.",
+      "path": "/contacts"
+    },
+    {
+      "id": "NTF-9FAD0859",
+      "createdAt": "2026-02-21T22:25:38.090Z",
+      "read": true,
+      "userId": "USR-01802456",
+      "triggeredByUserId": "USR-654D5359",
+      "type": "chat",
+      "title": "New Chat Message",
+      "message": "Test User: Any New Roles ?",
+      "path": "/contacts"
+    },
+    {
+      "id": "NTF-91330654",
+      "createdAt": "2026-02-21T22:25:31.179Z",
+      "read": true,
+      "userId": "USR-01802456",
+      "triggeredByUserId": "USR-654D5359",
+      "type": "chat",
+      "title": "New Chat Message",
+      "message": "Test User: Hello Boss",
+      "path": "/contacts"
+    }
+  ],
+  "messages": [
+    {
+      "id": "MSG-3A512F64",
+      "fromUserId": "USR-654D5359",
+      "toUserId": "USR-01802456",
+      "text": "Hello Boss",
+      "createdAt": "2026-02-21T22:25:31.179Z",
+      "readByRecipient": true
+    },
+    {
+      "id": "MSG-2BE95818",
+      "fromUserId": "USR-654D5359",
+      "toUserId": "USR-01802456",
+      "text": "Any New Roles ?",
+      "createdAt": "2026-02-21T22:25:38.090Z",
+      "readByRecipient": true
+    },
+    {
+      "id": "MSG-B3CDBEE2",
+      "fromUserId": "USR-01802456",
+      "toUserId": "USR-654D5359",
+      "text": "Yes sure",
+      "createdAt": "2026-02-21T22:26:51.863Z",
+      "readByRecipient": false
+    },
+    {
+      "id": "MSG-FBF9F528",
+      "fromUserId": "USR-01802456",
+      "toUserId": "USR-654D5359",
+      "text": "JOB-6300",
+      "createdAt": "2026-02-21T22:30:13.933Z",
+      "readByRecipient": false
+    },
+    {
+      "id": "MSG-97CB6EDA",
+      "fromUserId": "USR-A28D005D",
+      "toUserId": "USR-01802456",
+      "text": "Hello Boss",
+      "createdAt": "2026-02-21T22:33:27.120Z",
+      "readByRecipient": true
+    }
+  ],
+  "reports": [
+    {
+      "id": "RPT-7E1AB9A9",
+      "createdAt": "2026-02-21T21:23:31.087Z",
+      "createdByUserId": "USR-01802456",
+      "createdBy": "Omar M. Gouda",
+      "scope": "admin-all",
+      "shortlisted": 1,
+      "submitted": 0,
+      "interviewed": 1,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 72,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": [
+        {
+          "id": "RPT-69FFD613",
+          "createdAt": "2026-02-21T21:22:07.076Z",
+          "createdBy": "NewUser",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-55F85454",
+          "createdAt": "2026-02-21T21:17:58.452Z",
+          "createdBy": "Omar M. Gouda",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-5B190B87",
+          "createdAt": "2026-02-21T21:15:41.000Z",
+          "createdBy": "Abdulrahman Saied",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-2A79CFE0",
+          "createdAt": "2026-02-21T21:08:26.765Z",
+          "createdBy": "Abdelrahman Tammam",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-3AB9CD53",
+          "createdAt": "2026-02-21T19:51:04.105Z",
+          "createdBy": "mahmoud saeid",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-6E6A0D88",
+          "createdAt": "2026-02-21T19:49:07.869Z",
+          "createdBy": "Omar M. Gouda",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        }
+      ]
+    },
+    {
+      "id": "RPT-69FFD613",
+      "createdAt": "2026-02-21T21:22:07.076Z",
+      "createdByUserId": "USR-8BA60A0A",
+      "createdBy": "NewUser",
+      "scope": "user",
+      "shortlisted": 1,
+      "submitted": 0,
+      "interviewed": 0,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 3,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": []
+    },
+    {
+      "id": "RPT-55F85454",
+      "createdAt": "2026-02-21T21:17:58.452Z",
+      "createdByUserId": "USR-01802456",
+      "createdBy": "Omar M. Gouda",
+      "scope": "admin-all",
+      "shortlisted": 1,
+      "submitted": 0,
+      "interviewed": 0,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 58,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": [
+        {
+          "id": "RPT-5B190B87",
+          "createdAt": "2026-02-21T21:15:41.000Z",
+          "createdBy": "Abdulrahman Saied",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-2A79CFE0",
+          "createdAt": "2026-02-21T21:08:26.765Z",
+          "createdBy": "Abdelrahman Tammam",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-3AB9CD53",
+          "createdAt": "2026-02-21T19:51:04.105Z",
+          "createdBy": "mahmoud saeid",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        },
+        {
+          "id": "RPT-6E6A0D88",
+          "createdAt": "2026-02-21T19:49:07.869Z",
+          "createdBy": "Omar M. Gouda",
+          "submitted": 0,
+          "assigned": 0,
+          "conversion": 0
+        }
+      ]
+    },
+    {
+      "id": "RPT-5B190B87",
+      "createdAt": "2026-02-21T21:15:41.000Z",
+      "createdByUserId": "USR-80ED256A",
+      "createdBy": "Abdulrahman Saied",
+      "scope": "user",
+      "shortlisted": 0,
+      "submitted": 0,
+      "interviewed": 0,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 6,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": []
+    },
+    {
+      "id": "RPT-2A79CFE0",
+      "createdAt": "2026-02-21T21:08:26.765Z",
+      "createdByUserId": "USR-0B6DBCC6",
+      "createdBy": "Abdelrahman Tammam",
+      "scope": "user",
+      "shortlisted": 1,
+      "submitted": 0,
+      "interviewed": 0,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 2,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": []
+    },
+    {
+      "id": "RPT-3AB9CD53",
+      "createdAt": "2026-02-21T19:51:04.105Z",
+      "createdByUserId": "USR-19AB0AC1",
+      "createdBy": "mahmoud saeid",
+      "scope": "user",
+      "shortlisted": 0,
+      "submitted": 0,
+      "interviewed": 0,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 3,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": []
+    },
+    {
+      "id": "RPT-6E6A0D88",
+      "createdAt": "2026-02-21T19:49:07.869Z",
+      "createdByUserId": "USR-01802456",
+      "createdBy": "Omar M. Gouda",
+      "scope": "admin-all",
+      "shortlisted": 0,
+      "submitted": 0,
+      "interviewed": 0,
+      "assigned": 0,
+      "rejected": 0,
+      "conversion": 0,
+      "activities": 26,
+      "archiveDate": {
+        "year": "2026",
+        "month": "February",
+        "day": "21"
+      },
+      "extractedReports": []
+    }
+  ],
+  "tickets": []
+}
